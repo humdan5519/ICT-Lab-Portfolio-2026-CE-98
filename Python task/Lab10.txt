@@ -1,1 +1,1 @@
-This text contain instructions about python task of lab 10 .
+This text contain instructions about python task of lab 10 and created using Git Bash.
