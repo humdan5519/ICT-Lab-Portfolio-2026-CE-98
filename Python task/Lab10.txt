@@ -1,0 +1,1 @@
+This text contain instructions about python task of lab 10 .
